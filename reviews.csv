@@ -1,0 +1,8 @@
+customer_id,product_id,review_text,rating,review_date
+1,101,Great phone! Battery lasts all day.,5,2026-01-10
+2,101,Screen cracked in a week. Contact me at john@example.com,1,2026-01-12
+3,102,It's okay. Does the job.,3,2026-01-15
+4,102,Terrible support. Call me on 9876543210,2,2026-01-18
+5,103,Loved it. Fast delivery!,4,2026-01-20
+6,103,,5,2026-01-21
+7,101,Worst purchase ever,9,2026-01-22
